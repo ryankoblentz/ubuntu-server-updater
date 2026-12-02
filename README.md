@@ -97,3 +97,11 @@ The script was written, reviewed, and tested by the author.
 ## License
 
 This project is licensed under the MIT License. See the `LICENSE` file for details.
+
+## Disclaimer
+
+This software is provided as-is, without warranty. Users are responsible for reviewing the script, maintaining backups, and ensuring compatibility with their systems before execution.
+
+This script performs system-level package upgrades and may automatically reboot the host. Test in a non-production environment before deploying to critical infrastructure.
+
+Use at your own risk.
